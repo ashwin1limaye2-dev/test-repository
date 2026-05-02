@@ -1,0 +1,14 @@
+{
+  "name": "Scrim-s06i36k",
+  "description": "https://scrimba.com/advanced-javascript-c03kpi3kss/~0yhs/s0cm7b8fue/head",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vite": "latest"
+  },
+  "devDependencies": {}
+}
