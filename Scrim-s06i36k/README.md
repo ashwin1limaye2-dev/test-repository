@@ -1,5 +1,5 @@
 # Getting Started
-Install the dependencies and run the project
+Install the dependencies and run the project it should be fun
 ```
 npm install
 npm start
